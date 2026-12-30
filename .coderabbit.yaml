@@ -1,0 +1,8 @@
+reviews:
+  pre_merge_checks:
+    custom_checks:
+      - name: "Docs presence check"
+        mode: warning
+        instructions: |
+          Check that the changed files include a short note. You may use read-only repository tools to inspect the diff.
+          Pass if the change is a small documentation-style note; fail otherwise.
